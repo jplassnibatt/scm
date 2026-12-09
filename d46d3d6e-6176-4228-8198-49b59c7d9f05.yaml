@@ -17,6 +17,7 @@
         name: child
         nodeStep: 'true'
         project: scm_export
+        useName: 'true'
         uuid: f6e8a764-45bd-456c-adf9-2f71bc748de7
     keepgoing: false
     pluginConfig:
