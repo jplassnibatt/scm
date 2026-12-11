@@ -3,7 +3,7 @@
   executionEnabled: true
   id: 5efa83d3-a1e5-4fbe-9df1-f5d746ebde98
   loglevel: INFO
-  name: newname
+  name: new
   nodeFilterEditable: false
   plugins:
     ExecutionLifecycle: {}
