@@ -1,0 +1,38 @@
+- defaultTab: nodes
+  description: ''
+  executionEnabled: true
+  id: 7908cdd0-4617-401b-a911-27efa53a4872
+  loglevel: INFO
+  name: parent
+  nodeFilterEditable: false
+  plugins:
+    ExecutionLifecycle: {}
+  scheduleEnabled: true
+  schedules: []
+  sequence:
+    commands:
+    - exec: echo parent
+    - jobref:
+        group: ''
+        name: child
+        nodeStep: 'true'
+        project: export
+        useName: 'true'
+        uuid: eda39ae3-b4ea-440c-a07b-27406c165e7b
+    keepgoing: false
+    pluginConfig:
+      WorkflowStrategy:
+        node-first:
+          info: |-
+            <table>
+                <tr><td>1.</td><td class="text-info">NodeA</td> <td>step 1</td></tr>
+                <tr><td>2.</td><td class="text-info">"</td> <td>step 2</td></tr>
+                <tr><td>3.</td><td class="text-info">"</td> <td>step 3</td></tr>
+                <tr><td>4.</td><td class="text-muted">NodeB</td> <td>step 1</td></tr>
+                <tr><td>5.</td><td class="text-muted">"</td> <td>step 2</td></tr>
+                <tr><td>6.</td><td class="text-muted">"</td> <td>step 3</td></tr>
+            </table>
+    strategy: node-first
+  user: admin
+  uuid: 7908cdd0-4617-401b-a911-27efa53a4872
+
