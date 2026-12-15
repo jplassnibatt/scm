@@ -11,7 +11,7 @@
   schedules: []
   sequence:
     commands:
-    - exec: echo child
+    - exec: echo hi
     keepgoing: false
     pluginConfig:
       WorkflowStrategy:
