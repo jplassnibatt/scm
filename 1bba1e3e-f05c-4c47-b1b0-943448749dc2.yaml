@@ -3,7 +3,7 @@
   executionEnabled: true
   id: 1bba1e3e-f05c-4c47-b1b0-943448749dc2
   loglevel: INFO
-  name: echo edited from admin
+  name: echo
   nodeFilterEditable: false
   plugins:
     ExecutionLifecycle: {}
@@ -11,7 +11,7 @@
   schedules: []
   sequence:
     commands:
-    - exec: echo hi
+    - exec: echo "edited from admin"
     keepgoing: false
     pluginConfig:
       WorkflowStrategy:
