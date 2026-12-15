@@ -11,7 +11,7 @@
   schedules: []
   sequence:
     commands:
-    - exec: echo "parent edited"
+    - exec: echo "parent edited 2"
     - jobref:
         group: ''
         name: child
