@@ -3,7 +3,7 @@
   executionEnabled: true
   id: 1bba1e3e-f05c-4c47-b1b0-943448749dc2
   loglevel: INFO
-  name: echo
+  name: echo edited from admin
   nodeFilterEditable: false
   plugins:
     ExecutionLifecycle: {}
